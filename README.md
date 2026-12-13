@@ -12,11 +12,31 @@
 
 Pool Master is a premium pool game with real physics and spin: eight rule sets, seven computer levels, tournaments, a league and a career tour, ten training drills, and two-player games on one phone, over Wi-Fi or over Bluetooth. No adverts, no account and nothing to buy.
 
-- American 8-, 9- and 10-ball, UK World and International 8-ball, Blackball, Straight Pool, Killer, Speed Pool and practice
-- Seven computer levels, tournaments, a league and a career tour, plus ten training drills
-- Play a friend on the same phone, over Wi-Fi or hotspot, or over Bluetooth
-- Spin, precision aiming, replays, 50 cues and 30 tables
-- No adverts, no accounts, nothing to buy, no tracking
+### Rules and modes
+
+- **Eight rule sets:** American 8-, 9- and 10-ball, UK 8-ball World and International rules, Blackball, Straight Pool 14.1, Killer and Speed Pool.
+- **Proper rules:** Called balls and pockets, safeties, push-outs, ball in hand, fouls and illegal breaks, with a rule guide for every game.
+- **Free practice:** Rack how you like, re-spot balls and practise any shot.
+
+### Opponents and competitions
+
+- **Seven computer levels:** Four playing styles and an optional opponent that adapts to you. The best ones play pots, banks and safeties.
+- **Tournaments:** Knockout and double-elimination fields, a round-robin league and a career tour, all played on your phone.
+- **Training academy:** Ten drills, from straight pots and cut shots to banks, spin and safety play, with progress tracked.
+
+### Play with friends
+
+- **Same phone:** Pass and play on one device.
+- **Wi-Fi or hotspot:** Host or join a match on the same network, with the host approving who joins.
+- **Bluetooth:** Play a paired phone with no network at all.
+- **Share the game:** Send the app straight to a friend's phone from inside the game.
+
+### On the table
+
+- **Real physics:** A fine-grained simulation with sliding and rolling, cushion rebounds, spin and throw.
+- **30 tables and 50 cues:** Ten table styles in 6 to 9-foot sizes, ten cue families and five cloth speeds.
+- **Replays:** Watch the last shot again, step through it frame by frame or slow it down.
+- **Recorded sound:** Real ball clacks, breaks, pockets and ball return, with optional club ambience.
 
 ## Download the Pool Master APK
 
