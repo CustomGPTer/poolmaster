@@ -33,7 +33,8 @@ Pool Master is a premium pool game with real physics and spin: eight rule sets, 
 
 ### On the table
 
-- **Real physics:** A fine-grained simulation with sliding and rolling, cushion rebounds, spin and throw.
+- **Real physics:** Balls slide, roll, throw and spin as they do on real cloth, cushions give, and pockets have a shelf, so a ball can teeter, rattle or hang on the lip.
+- **Controller or keyboard:** Play the whole game with a gamepad or a keyboard, with labels showing which button does what.
 - **30 tables and 50 cues:** Ten table styles in 6 to 9-foot sizes, ten cue families and five cloth speeds.
 - **Replays:** Watch the last shot again, step through it frame by frame or slow it down.
 - **Recorded sound:** Real ball clacks, breaks, pockets and ball return, with optional club ambience.
