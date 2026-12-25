@@ -16,6 +16,7 @@ Pool Master is a premium pool game with real physics and spin: eight rule sets, 
 
 - **Eight rule sets:** American 8-, 9- and 10-ball, UK 8-ball World and International rules, Blackball, Straight Pool 14.1, Killer and Speed Pool.
 - **Proper rules:** Called balls and pockets, safeties, push-outs, ball in hand, fouls and illegal breaks, with a rule guide for every game.
+- **Fouls explained:** A pop-up says exactly what a foul was in the game you are playing, then who has ball in hand. The ball you have to hit is ringed.
 - **Free practice:** Rack how you like, re-spot balls and practise any shot.
 
 ### Opponents and competitions
@@ -34,6 +35,8 @@ Pool Master is a premium pool game with real physics and spin: eight rule sets, 
 ### On the table
 
 - **Real physics:** Touching balls, tight racks, side spin and cushions follow measurements of real tables, and pockets have a shelf, so a ball can teeter, rattle or hang on the lip.
+- **Spin at a touch:** Touch the cue ball and it grows. Slide the ring to where you want to strike, let go, and it is set.
+- **Shot clock:** 30, 45 or 60 seconds a shot, or none at all. Running out is a foul.
 - **Controller or keyboard:** Play the whole game with a gamepad or a keyboard, with labels showing which button does what.
 - **30 tables and 50 cues:** Ten table styles in 6 to 9-foot sizes, ten cue families and five cloth speeds.
 - **Replays:** Watch the last shot again, step through it frame by frame or slow it down.
