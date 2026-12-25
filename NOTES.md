@@ -1,16 +1,14 @@
-## Pool Master 1.1.8
+## Pool Master 1.1.9
 
-Longer rolls, real pockets and new menus.
+True breaks, real spin and deeper pockets.
 
-- Balls roll as far as they do on real cloth. Soft shots glide and creep to a stop, and the power bar is gentler at the bottom for touch shots.
-- Pockets have a shelf and a drop: a slow ball teeters on the edge, and balls can rattle, hang on the lip and be knocked in later.
-- Cushions give when a ball hits them, and side spin comes off the rubber as it should.
-- A spotted cue ball shows its spin in practice and drills. Choose it for every game, or never, in Settings.
-- Fifty repainted cues, with inlays, linen and leather wraps and soft shadows.
-- Every list, choice and message is in the club's own style, with pictures of the tables and cues.
-- Play the whole game from a controller or keyboard, with labels showing which button does what.
-- The first knock sounds at once.
-- A speed test in Settings shows how smoothly the game runs on your phone.
-- Your saves, statistics and settings carry over. To play between two phones, both now need 1.1.8.
+- Balls that touch now share a hit as real ones do. Plants go where they point, and a dead-centre hit on two balls sends both off at the same speed.
+- Racks are tight and never quite the same, so the whole pack opens up and no two breaks end alike.
+- Side spin has its full strength and lasts to a second cushion. Draw and follow match what a real tip can give.
+- Cushions give back less to a harder hit, so soft balls run on and hard ones stay on the table.
+- Every hit is played in the order it happens, so the aiming line and the shot always agree on what is hit first.
+- Hard pots strike the back of the pocket and drop. Balls fall out of sight behind the lip.
+- Pots sound as hard as they were hit: a soft clunk or a sharp crack.
+- Your saves, statistics and settings carry over. To play between two phones, both now need 1.1.9.
 
 Download PoolMaster.apk below, or from https://torusapps.com/poolmaster/
